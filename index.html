@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise for Zoha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f7d4d4 0%, #ffaaaa 100%); /* Soft pink gradient */
+            color: #4a2121;
+            text-align: center;
+        }
+        .intro-box {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 90%;
+            animation: fadeIn 2s ease-out;
+        }
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4em;
+            color: #d8576d;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .enter-button {
+            background-color: #d8576d;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(216, 87, 109, 0.4);
+        }
+        .enter-button:hover {
+            background-color: #b94b5f;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(216, 87, 109, 0.6);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="intro-box">
+        <h1>For My Zoha ❤️</h1>
+        <p>You mean the world to me. I made something special just for you.</p>
+        <a href="index.html" class="enter-button">Discover the Surprise</a>
+    </div>
+</body><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love Letter to Zoha - Zeeshan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* --- CSS STYLING --- (Same as before, but ensure the fonts are linked!) */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #fceabb, #f8b500); 
+            color: #333;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: background-color 0.5s ease-in-out; 
+        }
+
+        header h1 {
+            font-family: 'Dancing Script', cursive; 
+            color: #d8576d; 
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .message-section {
+            margin: 30px 0;
+            padding: 40px;
+            background-color: #ffe0b2; 
+            border-radius: 15px;
+            border: 2px solid #ffab40; /* Stronger border */
+        }
+
+        .message-section h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #d8576d;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            cursor: pointer; 
+        }
+
+        .message-section p {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15em; /* Slightly larger text */
+            color: #444;
+            white-space: pre-wrap;
+            line-height: 1.8;
+            text-align: justify; /* Justify text for a formal letter look */
+        }
+        
+        .photo-heading {
+            font-family: 'Dancing Script', cursive; 
+            font-size: 2.5em;
+            color: #d8576d;
+            margin: 40px 0 20px 0;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+            gap: 15px;
+            padding: 20px 0;
+        }
+
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 250px; 
+            object-fit: cover; 
+            display: block;
+            border-radius: 10px;
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        /* [ ... other styles remain the same ... ] */
+    </style>
+</head>
+<body>
+    
+    <div class="container" id="main-container">
+        
+        <header>
+            <h1>My Beautiful Zoha,</h1>
+        </header>
+
+        <section class="message-section">
+            <h2 id="message-heading">The Words I Wish to Tell You Every Day... (Click Me!)</h2>
+            <p>
+                My Dearest Zoha,
+                <br><br>
+                From the moment you walked into my life, you didn't just change it—you became its center. You are the warmth in my mornings and the peace in my evenings. Your smile has the power to melt away every worry, and your presence makes even the most ordinary moments feel like a beautiful fairytale. I often look at you and wonder how I got so incredibly lucky. This isn't just a website; it's a small window into the massive love I hold for you, and a promise to always cherish every laugh, every quiet moment, and every adventure we share. You are my greatest joy.
+                <br><br>
+                Thank you for being the most supportive, loving, and beautiful soul a man could ever ask for.
+                <br><br>
+                With all my love, always and forever,
+                Zeeshan
+            </p>
+        </section>
+
+        <h2 class="photo-heading">Our Best Memories So Far...</h2>
+        
+        <section class="photo-gallery">
+            <div class="photo-item">
+                <img src="zoha1.jpeg" alt="You and me at the supermarket, Zoha.">
+            </div>
+            <div class="photo-item">
+                <img src="zoha2.jpeg" alt="A lovely evening walk with you, Zoha.">
+            </div>
+            <div class="photo-item">
+                <img src="zoha3.jpeg" alt="My beautiful Zoha, dressed elegantly.">
+            </div>
+            <div class="photo-item">
+                <img src="zoha4.jpeg" alt="Zoha, looking radiant with a thumbs up.">
+            </div>
+            <div class="photo-item">
+                <img src="zoha5.jpeg" alt="Another sweet moment with you, Zoha, at the supermarket.">
+            </div>
+        </section>
+
+        <footer>
+            Created with the deepest love for Zoha ❤️ by Zeeshan
+        </footer>
+    </div>
+    
+    <script>
+        function changeTheme() {
+            // 1. Get the container element
+            const container = document.getElementById('main-container');
+            
+            // 2. Define a list of romantic or fun background colors (hex codes)
+            // Lighter, friendlier colors for the main container
+            const colors = ['#f9f9f9', '#fff3e0', '#e0f7fa', '#fce4ec']; 
+            
+            // 3. Get a random color index
+            const randomIndex = Math.floor(Math.random() * colors.length);
+            const newColor = colors[randomIndex];
+            
+            // 4. Update the container's background color
+            container.style.backgroundColor = newColor;
+        }
+
+        // 5. Run the function when the heading is clicked
+        const heading = document.getElementById('message-heading');
+
+        if (heading) {
+            heading.addEventListener('click', changeTheme);
+        }
+    </script>
+</body>
+</html>
+</html>
